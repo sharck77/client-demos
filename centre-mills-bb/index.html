@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centre Mills Bed &amp; Breakfast — Rebersburg, Pennsylvania</title>
+  <meta name="description" content="Centre Mills Bed &amp; Breakfast in Rebersburg, PA — A quiet historic country retreat in Penns Valley with heritage suites, farm-style morning breakfast, and serene valley views." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --linen: #FBF8F3;
+      --parchment: #F2ECE2;
+      --surface: #FFFFFF;
+      --burgundy: #5C2C2D;
+      --burgundy-dark: #431F20;
+      --olive: #4A5D4E;
+      --olive-soft: #E9EFEA;
+      --ink: #241F1D;
+      --muted: #655C56;
+      --border: #E2D9CC;
+      --font-serif: 'Lora', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--linen);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(251, 248, 243, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+      gap: 24px;
+    }
+    .brand { display: flex; flex-direction: column; gap: 2px; }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--burgundy);
+      line-height: 1.08;
+    }
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--olive);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--burgundy); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-burgundy {
+      background: var(--burgundy);
+      color: #FBF8F3;
+    }
+    .btn-burgundy:hover { background: var(--burgundy-dark); }
+    .btn-outline-olive {
+      background: transparent;
+      color: var(--olive);
+      border-color: rgba(74, 93, 78, 0.45);
+    }
+    .btn-outline-olive:hover {
+      background: var(--olive-soft);
+      border-color: var(--olive);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+      color: var(--burgundy);
+      cursor: pointer;
+    }
+    .mobile-menu {
+      display: none;
+      background: var(--linen);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 24px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 11px 0;
+      color: var(--ink);
+      border-bottom: 1px solid var(--parchment);
+    }
+    .mobile-menu .btn { margin-top: 16px; width: 100%; }
+
+    /* Editorial Centered Hero */
+    .hero {
+      padding: 40px 0 76px;
+    }
+    .hero-top {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 30px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--olive);
+      margin-bottom: 16px;
+    }
+    .eyebrow::before, .eyebrow::after {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: rgba(74, 93, 78, 0.5);
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.14;
+      color: var(--burgundy);
+      margin-bottom: 18px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--olive);
+    }
+    .hero-lead {
+      font-size: 1.03rem;
+      color: var(--muted);
+      max-width: 610px;
+      margin: 0 auto 28px;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .hero-frame {
+      padding: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 24px 52px -28px rgba(92, 44, 45, 0.22);
+    }
+    .hero-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 8.5;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    /* Section base */
+    section { padding: 84px 0; }
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 48px;
+    }
+    .section-kicker {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--olive);
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.95rem, 3vw, 2.65rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--burgundy);
+      margin-bottom: 12px;
+    }
+    .section-head p { color: var(--muted); font-size: 0.96rem; }
+
+    /* Guest Suites Editorial Rows */
+    .suites-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .suite-row {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+      padding: 36px 0;
+      border-bottom: 1px solid var(--parchment);
+    }
+    .suite-row:first-of-type { padding-top: 0; }
+    .suite-row:last-of-type { border-bottom: none; padding-bottom: 0; }
+    .suite-row.reverse .suite-photo { order: 2; }
+    .suite-photo {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+    }
+    .suite-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .suite-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--olive);
+      margin-bottom: 8px;
+    }
+    .suite-content h3 {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 400;
+      color: var(--burgundy);
+      margin-bottom: 12px;
+    }
+    .suite-content p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .suite-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .suite-pill {
+      font-size: 0.78rem;
+      color: var(--olive);
+      background: var(--olive-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+
+    /* Morning Breakfast Spread */
+    .breakfast-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 54px;
+      align-items: center;
+    }
+    .breakfast-photo {
+      padding: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .breakfast-photo img {
+      width: 100%;
+      aspect-ratio: 4 / 3.1;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .breakfast-notes {
+      display: grid;
+      gap: 16px;
+      margin-top: 26px;
+    }
+    .b-note {
+      padding-left: 18px;
+      border-left: 2px solid var(--burgundy);
+    }
+    .b-note strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.06rem;
+      color: var(--burgundy);
+      margin-bottom: 3px;
+    }
+    .b-note p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Explore Penns Valley */
+    .valley-section {
+      background: var(--parchment);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .valley-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .valley-card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 22px;
+    }
+    .valley-tag {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--olive);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .valley-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      color: var(--burgundy);
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+    .valley-card p { font-size: 0.87rem; color: var(--muted); }
+
+    /* Stay Inquiry Form */
+    .inquiry-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+    }
+    .inquiry-aside {
+      background: var(--burgundy);
+      color: #FBF8F3;
+      padding: 46px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .inquiry-aside h2 {
+      font-family: var(--font-serif);
+      font-size: 2.1rem;
+      font-weight: 400;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .inquiry-aside p { color: rgba(251, 248, 243, 0.82); font-size: 0.93rem; }
+    .inq-meta {
+      border-top: 1px solid rgba(251, 248, 243, 0.18);
+      padding-top: 22px;
+      display: grid;
+      gap: 14px;
+    }
+    .inq-meta-item span {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #DFC3BA;
+      margin-bottom: 3px;
+    }
+    .inq-meta-item strong, .inq-meta-item a { font-size: 0.94rem; color: #FFFFFF; font-weight: 600; }
+
+    .inquiry-form-wrap { padding: 46px 42px; }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 0.8rem; font-weight: 600; color: var(--burgundy); }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--linen);
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--burgundy);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .form-foot {
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .form-note { font-size: 0.78rem; color: var(--muted); max-width: 290px; }
+
+    .confirm-box {
+      display: none;
+      padding: 28px;
+      background: var(--linen);
+      border: 1px solid var(--olive);
+      border-radius: 8px;
+    }
+    .confirm-box.show { display: block; }
+    .confirm-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      color: var(--burgundy);
+      margin-bottom: 10px;
+    }
+    .confirm-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+    .confirm-summary {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      font-size: 0.86rem;
+      color: var(--ink);
+      margin-bottom: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--burgundy-dark);
+      color: rgba(251, 248, 243, 0.74);
+      padding: 40px 0 26px;
+    }
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(251, 248, 243, 0.14);
+    }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; font-size: 0.85rem; }
+    .footer-links a:hover { color: #FFFFFF; }
+    .preview-bar {
+      padding-top: 18px;
+      text-align: center;
+      font-size: 0.77rem;
+      color: rgba(251, 248, 243, 0.62);
+    }
+    .preview-bar a { color: #DFC3BA; }
+
+    @media (max-width: 960px) {
+      .nav-links, .header-cta { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .suite-row, .breakfast-grid, .valley-grid, .inquiry-box, .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .suite-row.reverse .suite-photo { order: 0; }
+      .hero { padding: 40px 0 60px; }
+      .inquiry-aside, .inquiry-form-wrap { padding: 32px 24px; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235C2C2D'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif' font-size='18'%3EC%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Centre Mills</span>
+        <span class="brand-sub">Bed &amp; Breakfast · Rebersburg, PA</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#suites">Guest Suites</a></li>
+          <li><a href="#breakfast">Morning Breakfast</a></li>
+          <li><a href="#valley">Penns Valley</a></li>
+          <li><a href="#inquire">Stay Inquiry</a></li>
+        </ul>
+      </nav>
+      <a href="#inquire" class="btn btn-burgundy header-cta">Inquire About a Stay</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#suites">Guest Suites</a>
+      <a href="#breakfast">Morning Breakfast</a>
+      <a href="#valley">Penns Valley</a>
+      <a href="#inquire">Stay Inquiry</a>
+      <a href="#inquire" class="btn btn-burgundy">Inquire About a Stay</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="eyebrow">Rebersburg · Centre County, Pennsylvania</div>
+          <h1>A Quiet Country Retreat in <em>Penns Valley</em></h1>
+          <p class="hero-lead">
+            Slow down among rolling Appalachian hills, wrap-around porch mornings, and warm historic charm — minutes from Penns Creek trout waters and a scenic drive from State College.
+          </p>
+          <div class="hero-actions">
+            <a href="#inquire" class="btn btn-burgundy">Check Stay Availability</a>
+            <a href="#suites" class="btn btn-outline-olive">Explore Guest Suites</a>
+          </div>
+        </div>
+        <div class="hero-frame">
+          <img src="../assets/centremills-hero.jpg" alt="Centre Mills Bed and Breakfast historic farmhouse and wrap-around porch in Penns Valley" />
+        </div>
+      </div>
+    </section>
+
+    <section id="suites" class="suites-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Accommodations</div>
+          <h2>Guest Rooms &amp; Heritage Suites</h2>
+          <p>Thoughtfully appointed rooms combining 19th-century Pennsylvania country character with crisp linens, peaceful views, and unhurried comfort.</p>
+        </div>
+
+        <article class="suite-row">
+          <div class="suite-photo">
+            <img src="../assets/centremills-room-heritage.jpg" alt="The Heritage Four-Poster Suite at Centre Mills Bed and Breakfast" />
+          </div>
+          <div class="suite-content">
+            <div class="suite-tag">Signature Suite · Up to 2 Guests</div>
+            <h3>The Heritage Four-Poster Suite</h3>
+            <p>Anchored by a classic cherry wood four-poster bed and wide-plank hardwood floors, this bright corner suite looks out over quiet Penns Valley meadows and offers a cozy reading nook by the window.</p>
+            <div class="suite-features">
+              <span class="suite-pill">King Four-Poster Bed</span>
+              <span class="suite-pill">Private En-Suite Bath</span>
+              <span class="suite-pill">Meadow Views</span>
+              <span class="suite-pill">Full Breakfast Included</span>
+            </div>
+            <a href="#inquire" class="btn btn-outline-olive pick-suite" data-suite="The Heritage Four-Poster Suite">Inquire About This Suite</a>
+          </div>
+        </article>
+
+        <article class="suite-row reverse">
+          <div class="suite-photo">
+            <img src="../assets/centremills-room-garden.jpg" alt="The Botanical Garden Room at Centre Mills Bed and Breakfast" />
+          </div>
+          <div class="suite-content">
+            <div class="suite-tag">Romantic Retreat · Up to 2 Guests</div>
+            <h3>The Botanical Garden Room</h3>
+            <p>Soft linen tones, fresh seasonal wildflowers, and gentle morning light overlooking the perennial gardens make this room a favorite for weekend getaways and quiet anniversary stays.</p>
+            <div class="suite-features">
+              <span class="suite-pill">Queen Bed</span>
+              <span class="suite-pill">Garden View</span>
+              <span class="suite-pill">Private Bath</span>
+              <span class="suite-pill">Complimentary Wi-Fi</span>
+            </div>
+            <a href="#inquire" class="btn btn-outline-olive pick-suite" data-suite="The Botanical Garden Room">Inquire About This Room</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="breakfast">
+      <div class="container breakfast-grid">
+        <div class="breakfast-photo">
+          <img src="../assets/centremills-breakfast.jpg" alt="Farm-style morning breakfast served at Centre Mills Bed and Breakfast" />
+        </div>
+        <div>
+          <div class="section-kicker">Morning Hospitality</div>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(1.95rem, 3vw, 2.6rem); font-weight: 400; color: var(--burgundy); line-height: 1.2; margin-bottom: 14px;">
+            Unhurried Farm-Style Mornings
+          </h2>
+          <p style="color: var(--muted);">
+            Every stay includes a freshly prepared country breakfast served with warm coffee, local Pennsylvania ingredients, and the peaceful rhythm of the valley outside.
+          </p>
+          <div class="breakfast-notes">
+            <div class="b-note">
+              <strong>Freshly Baked Every Morning</strong>
+              <p>Warm buttermilk biscuits, seasonal fruit, fluffy pancakes with pure maple syrup, and farm-fresh eggs cooked to order.</p>
+            </div>
+            <div class="b-note">
+              <strong>Porch &amp; Garden Coffee</strong>
+              <p>Early risers are welcome to enjoy steaming coffee on the wrap-around porch while the morning mist lifts over the fields.</p>
+            </div>
+            <div class="b-note">
+              <strong>Dietary Care with Advance Notice</strong>
+              <p>Let us know any dietary preferences when you inquire so we can prepare a thoughtful breakfast tailored to your stay.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="valley" class="valley-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Explore Centre County</div>
+          <h2>Right in the heart of Penns Valley</h2>
+          <p>Whether you are here for world-class fly fishing, Penn State weekends, or a peaceful drive through Central Pennsylvania, everything is close by.</p>
+        </div>
+
+        <div class="valley-grid">
+          <article class="valley-card">
+            <span class="valley-tag">Angling</span>
+            <h3>Penns Creek Trout Fishing</h3>
+            <p>One of Pennsylvania's premier limestone trout streams is just minutes away, renowned for spring hatches and serene wooded bends.</p>
+          </article>
+          <article class="valley-card">
+            <span class="valley-tag">Outdoors</span>
+            <h3>State Forest Hiking</h3>
+            <p>Explore scenic ridges, quiet overlooks, and shaded trails throughout Bald Eagle State Forest and nearby Poe Paddy State Park.</p>
+          </article>
+          <article class="valley-card">
+            <span class="valley-tag">Nearby Town</span>
+            <h3>State College &amp; Penn State</h3>
+            <p>Enjoy an easy country drive to university events, football weekends, graduation ceremonies, and downtown dining without the bustle.</p>
+          </article>
+          <article class="valley-card">
+            <span class="valley-tag">Countryside</span>
+            <h3>Scenic Valley Drives</h3>
+            <p>Wander past historic barns, roadside farm stands, local bakeries, and quiet backroads across Rebersburg and Millheim.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="inquire">
+      <div class="container">
+        <div class="inquiry-box">
+          <div class="inquiry-aside">
+            <div>
+              <div class="section-kicker" style="color: #DFC3BA;">Stay Inquiry</div>
+              <h2>Plan your getaway to Centre Mills</h2>
+              <p>Share your preferred dates and suite choice, and we will personally reply by email with availability and stay details.</p>
+            </div>
+            <div class="inq-meta">
+              <div class="inq-meta-item">
+                <span>Location</span>
+                <strong>Rebersburg · Penns Valley, PA</strong>
+              </div>
+              <div class="inq-meta-item">
+                <span>Direct Email</span>
+                <a href="mailto:centremills@gmail.com">centremills@gmail.com</a>
+              </div>
+              <div class="inq-meta-item">
+                <span>Included</span>
+                <strong>Full Farm-Style Morning Breakfast</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-form-wrap">
+            <form id="innForm">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="innCheckin">Check-in Date *</label>
+                  <input type="date" id="innCheckin" required />
+                </div>
+                <div class="field">
+                  <label for="innCheckout">Check-out Date *</label>
+                  <input type="date" id="innCheckout" required />
+                </div>
+                <div class="field">
+                  <label for="innGuests">Number of Guests</label>
+                  <select id="innGuests">
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="2 Guests" selected>2 Guests</option>
+                    <option value="3–4 Guests (2 Rooms)">3–4 Guests (2 Rooms)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="innSuite">Suite Preference</label>
+                  <select id="innSuite">
+                    <option value="The Heritage Four-Poster Suite">The Heritage Four-Poster Suite</option>
+                    <option value="The Botanical Garden Room">The Botanical Garden Room</option>
+                    <option value="Either Available Suite">Either Available Suite</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="innName">Your Name *</label>
+                  <input type="text" id="innName" placeholder="e.g., Claire Bennett" required />
+                </div>
+                <div class="field">
+                  <label for="innEmail">Email Address *</label>
+                  <input type="email" id="innEmail" placeholder="name@example.com" required />
+                </div>
+                <div class="field full">
+                  <label for="innNotes">Special Notes or Dietary Preferences</label>
+                  <textarea id="innNotes" placeholder="Tell us about your visit, arrival timing, or any breakfast preferences..."></textarea>
+                </div>
+              </div>
+              <div class="form-foot">
+                <p class="form-note">No payment is required now. We respond personally to confirm dates and details.</p>
+                <button type="submit" class="btn btn-burgundy">Send Stay Inquiry</button>
+              </div>
+            </form>
+
+            <div class="confirm-box" id="innConfirm" role="status" aria-live="polite">
+              <h3>Stay Inquiry Recorded</h3>
+              <p>Thank you! On the live website, your inquiry goes directly to <strong>centremills@gmail.com</strong> so the innkeepers can confirm availability.</p>
+              <div class="confirm-summary" id="innSummary"></div>
+              <button type="button" class="btn btn-burgundy" id="innReset">Send Another Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <span class="brand-name" style="color: #FBF8F3;">Centre Mills</span>
+          <span class="brand-sub" style="color: #DFC3BA;">Bed &amp; Breakfast · Rebersburg, PA</span>
+        </div>
+        <div class="footer-links">
+          <a href="#suites">Guest Suites</a>
+          <a href="#breakfast">Morning Breakfast</a>
+          <a href="#valley">Penns Valley</a>
+          <a href="mailto:centremills@gmail.com">centremills@gmail.com</a>
+        </div>
+      </div>
+      <div class="preview-bar">
+        Website preview crafted by Daniel Dorunga · TIDYROX S.R.L. · <a href="mailto:daniel.dorunga@tidyrox.com">daniel.dorunga@tidyrox.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileToggle.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      mobileToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    document.querySelectorAll('.pick-suite').forEach(a => {
+      a.addEventListener('click', () => {
+        const sel = document.getElementById('innSuite');
+        if (sel && a.dataset.suite) sel.value = a.dataset.suite;
+      });
+    });
+
+    const innForm = document.getElementById('innForm');
+    const innConfirm = document.getElementById('innConfirm');
+    const innSummary = document.getElementById('innSummary');
+    const innReset = document.getElementById('innReset');
+
+    innForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('innName').value.trim();
+      const email = document.getElementById('innEmail').value.trim();
+      const ci = document.getElementById('innCheckin').value;
+      const co = document.getElementById('innCheckout').value;
+      const guests = document.getElementById('innGuests').value;
+      const suite = document.getElementById('innSuite').value;
+      innSummary.innerHTML =
+        '<div><strong>Guest:</strong> ' + name.replace(/</g, '&lt;') + ' (' + email.replace(/</g, '&lt;') + ')</div>' +
+        '<div><strong>Dates:</strong> ' + ci + ' → ' + co + '</div>' +
+        '<div><strong>Suite:</strong> ' + suite + ' · ' + guests + '</div>';
+      innForm.style.display = 'none';
+      innConfirm.classList.add('show');
+    });
+
+    innReset.addEventListener('click', () => {
+      innForm.reset();
+      innConfirm.classList.remove('show');
+      innForm.style.display = 'block';
+    });
+  </script>
+</body>
+</html>

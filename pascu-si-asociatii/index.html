@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pascu și Asociații — Societate de Avocatură · București</title>
+  <meta name="description" content="Pascu și Asociații — Asistență juridică riguroasă pentru companii și persoane fizice în București. Drept comercial, litigii, drept civil, imobiliar și consultanță contractuală." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B1622;
+      --navy-mid: #122234;
+      --navy-light: #1A3047;
+      --gold: #B8965A;
+      --gold-soft: #D3B680;
+      --ivory: #F7F5F0;
+      --stone: #EAE5DC;
+      --surface: #FFFFFF;
+      --ink: #17212B;
+      --muted: #525E6A;
+      --border: #DDD7CC;
+      --font-serif: 'Libre Baskerville', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(11, 22, 34, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(184, 150, 90, 0.22);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+      gap: 24px;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+    }
+    .brand-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.78);
+      letter-spacing: 0.02em;
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--gold-soft); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 26px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 3px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .btn-gold:hover {
+      background: var(--gold-soft);
+    }
+    .btn-outline-gold {
+      background: transparent;
+      color: var(--gold-soft);
+      border-color: rgba(184, 150, 90, 0.65);
+    }
+    .btn-outline-gold:hover {
+      background: rgba(184, 150, 90, 0.14);
+      border-color: var(--gold-soft);
+    }
+    .btn-navy {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+    .btn-navy:hover {
+      background: var(--navy-light);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid rgba(184, 150, 90, 0.45);
+      border-radius: 3px;
+      padding: 8px 10px;
+      color: var(--gold-soft);
+      cursor: pointer;
+    }
+    .mobile-menu {
+      display: none;
+      background: var(--navy);
+      border-bottom: 1px solid rgba(184, 150, 90, 0.25);
+      padding: 16px 24px 24px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 12px 0;
+      color: rgba(255,255,255,0.86);
+      font-size: 0.92rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .mobile-menu .btn { margin-top: 16px; width: 100%; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 86vh;
+      display: flex;
+      align-items: center;
+      padding: 148px 0 96px;
+      background: var(--navy);
+      color: #FFFFFF;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.34;
+    }
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(95deg, rgba(11, 22, 34, 0.96) 0%, rgba(11, 22, 34, 0.84) 55%, rgba(11, 22, 34, 0.62) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 24px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 1px;
+      background: var(--gold);
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.35rem, 4.2vw, 3.55rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: #FFFFFF;
+      margin-bottom: 24px;
+    }
+    .hero-lead {
+      font-size: 1.05rem;
+      color: rgba(247, 245, 240, 0.8);
+      max-width: 600px;
+      margin-bottom: 38px;
+      line-height: 1.75;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+    .hero-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(184, 150, 90, 0.28);
+      max-width: 720px;
+    }
+    .hero-strip-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+    .hero-strip-text {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* Sections */
+    section { padding: 92px 0; }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+    .section-head .eyebrow { color: var(--gold); }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3vw, 2.55rem);
+      font-weight: 400;
+      line-height: 1.26;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Practice Areas Grid */
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .practice-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold);
+      padding: 34px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .practice-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 44px -26px rgba(11, 22, 34, 0.24);
+    }
+    .roman {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      color: var(--gold);
+      letter-spacing: 0.14em;
+      margin-bottom: 12px;
+    }
+    .practice-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+    .practice-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .practice-link {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--stone);
+      transition: color 0.2s ease;
+    }
+    .practice-link:hover { color: var(--gold); }
+
+    /* Workflow Band */
+    .workflow-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .workflow-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .steps-list {
+      display: grid;
+      gap: 28px;
+    }
+    .step-row {
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 20px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--stone);
+    }
+    .step-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .step-num {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--gold);
+      font-style: italic;
+      padding-top: 2px;
+    }
+    .step-row h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .step-row p {
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+    .workflow-image {
+      position: relative;
+      padding: 14px;
+      border: 1px solid var(--border);
+      background: var(--ivory);
+    }
+    .workflow-image img {
+      width: 100%;
+      aspect-ratio: 4 / 3.2;
+      object-fit: cover;
+    }
+
+    /* Principles Navy Band */
+    .principles-band {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 84px 0;
+    }
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      margin-top: 44px;
+    }
+    .principle-item {
+      border-left: 1px solid rgba(184, 150, 90, 0.55);
+      padding-left: 24px;
+    }
+    .principle-item h3 {
+      font-family: var(--font-serif);
+      font-size: 1.16rem;
+      color: var(--gold-soft);
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+    .principle-item p {
+      font-size: 0.9rem;
+      color: rgba(247, 245, 240, 0.76);
+      line-height: 1.7;
+    }
+
+    /* Consultation Form */
+    .consult-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .consult-aside h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 2.8vw, 2.4rem);
+      font-weight: 400;
+      color: var(--navy);
+      margin-bottom: 16px;
+      line-height: 1.28;
+    }
+    .consult-aside p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+    .legal-meta {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: grid;
+      gap: 16px;
+    }
+    .legal-meta-item span {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .legal-meta-item strong, .legal-meta-item a {
+      font-size: 0.95rem;
+      color: var(--navy);
+      font-weight: 600;
+    }
+    .consult-form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 42px 40px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      background: var(--ivory);
+      color: var(--ink);
+      font-size: 0.92rem;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 112px; resize: vertical; }
+    .form-footer {
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .confidential-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      max-width: 310px;
+    }
+    .confirm-box {
+      display: none;
+      padding: 28px;
+      background: var(--ivory);
+      border: 1px solid var(--gold);
+    }
+    .confirm-box.show { display: block; }
+    .confirm-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .confirm-box p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .confirm-details {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 14px 16px;
+      font-size: 0.85rem;
+      color: var(--ink);
+      margin-bottom: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: rgba(247, 245, 240, 0.72);
+      padding: 44px 0 28px;
+      border-top: 1px solid rgba(184, 150, 90, 0.25);
+    }
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
+    }
+    .footer-links a:hover { color: var(--gold-soft); }
+    .preview-bar {
+      padding-top: 18px;
+      text-align: center;
+      font-size: 0.77rem;
+      color: rgba(247, 245, 240, 0.6);
+    }
+    .preview-bar a { color: var(--gold-soft); }
+
+    @media (max-width: 960px) {
+      .nav-links, .header-cta { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .practice-grid, .principles-grid { grid-template-columns: 1fr; }
+      .workflow-layout, .consult-grid { grid-template-columns: 1fr; }
+      .hero-strip, .form-grid { grid-template-columns: 1fr; }
+      .hero { min-height: auto; padding: 124px 0 72px; }
+      .consult-form-card { padding: 28px 22px; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1622'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif' font-size='18'%3EP%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Pascu și Asociații</span>
+        <span class="brand-sub">Societate de Avocatură · București</span>
+      </a>
+      <nav aria-label="Navigație principală">
+        <ul class="nav-links">
+          <li><a href="#arii">Arii de practică</a></li>
+          <li><a href="#proces">Proces de colaborare</a></li>
+          <li><a href="#principii">Principii</a></li>
+          <li><a href="#consultatie">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#consultatie" class="btn btn-outline-gold header-cta">Solicită o consultație</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Deschide meniul" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#arii">Arii de practică</a>
+      <a href="#proces">Proces de colaborare</a>
+      <a href="#principii">Principii</a>
+      <a href="#consultatie">Contact</a>
+      <a href="#consultatie" class="btn btn-gold">Solicită o consultație</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="../assets/pascu-hero.jpg" alt="Sala de consiliu și biblioteca juridică Pascu și Asociații" />
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">București · Asistență Juridică Specializată</div>
+          <h1>Asistență juridică riguroasă pentru companii și persoane fizice</h1>
+          <p class="hero-lead">
+            Oferim consultanță preventivă, redactare contractuală și reprezentare în fața instanțelor, printr-o abordare pragmatică, discretă și orientată spre protejarea intereselor legitime ale clienților noștri.
+          </p>
+          <div class="hero-actions">
+            <a href="#consultatie" class="btn btn-gold">Solicită o consultație confidențială</a>
+            <a href="#arii" class="btn btn-outline-gold">Arii de practică</a>
+          </div>
+          <div class="hero-strip">
+            <div>
+              <div class="hero-strip-label">Confidențialitate</div>
+              <div class="hero-strip-text">Secret profesional respectat integral încă din primul contact.</div>
+            </div>
+            <div>
+              <div class="hero-strip-label">Claritate</div>
+              <div class="hero-strip-text">Analiză realistă a riscurilor și a opțiunilor procedurale.</div>
+            </div>
+            <div>
+              <div class="hero-strip-label">Reprezentare</div>
+              <div class="hero-strip-text">Asistență dedicată în negocieri, litigii și arbitraj.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="arii">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Expertiză Juridică</div>
+          <h2>Arii principale de practică</h2>
+          <p>Acoperim nevoile juridice esențiale ale antreprenorilor, societăților comerciale și persoanelor fizice, atât în faza de prevenție, cât și în soluționarea disputelor.</p>
+        </div>
+
+        <div class="practice-grid">
+          <article class="practice-card">
+            <div>
+              <div class="roman">I.</div>
+              <h3>Drept Comercial &amp; Corporate</h3>
+              <p>Asistență pentru înființare, reorganizare, relații între asociați, guvernanță corporativă, cesiuni de părți sociale și operațiuni curente ale societăților comerciale.</p>
+            </div>
+            <a href="#consultatie" class="practice-link select-area" data-area="Drept Comercial & Corporate">Solicită consultanță →</a>
+          </article>
+
+          <article class="practice-card">
+            <div>
+              <div class="roman">II.</div>
+              <h3>Litigii &amp; Arbitraj</h3>
+              <p>Reprezentare în fața instanțelor de judecată de toate gradele și în proceduri arbitrale, recuperare de creanțe, dispute comerciale și contencios administrativ.</p>
+            </div>
+            <a href="#consultatie" class="practice-link select-area" data-area="Litigii & Arbitraj">Solicită consultanță →</a>
+          </article>
+
+          <article class="practice-card">
+            <div>
+              <div class="roman">III.</div>
+              <h3>Drept Civil</h3>
+              <p>Asistență și reprezentare în materia obligațiilor civile, răspundere contractuală și delictuală, partaje, succesiuni și apărarea dreptului de proprietate.</p>
+            </div>
+            <a href="#consultatie" class="practice-link select-area" data-area="Drept Civil">Solicită consultanță →</a>
+          </article>
+
+          <article class="practice-card">
+            <div>
+              <div class="roman">IV.</div>
+              <h3>Drept Imobiliar</h3>
+              <p>Verificări juridice (due diligence) înainte de achiziție, redactare și negociere antecontracte, contracte de vânzare, închiriere și litigii funciare.</p>
+            </div>
+            <a href="#consultatie" class="practice-link select-area" data-area="Drept Imobiliar">Solicită consultanță →</a>
+          </article>
+
+          <article class="practice-card">
+            <div>
+              <div class="roman">V.</div>
+              <h3>Dreptul Muncii</h3>
+              <p>Consultanță pentru angajatori și angajați privind contractele individuale, regulamentele interne, reorganizările de personal și soluționarea conflictelor de muncă.</p>
+            </div>
+            <a href="#consultatie" class="practice-link select-area" data-area="Dreptul Muncii">Solicită consultanță →</a>
+          </article>
+
+          <article class="practice-card">
+            <div>
+              <div class="roman">VI.</div>
+              <h3>Consultanță Contractuală</h3>
+              <p>Redactare, revizuire și negociere de contracte comerciale, prestări servicii, parteneriate și acorduri de confidențialitate, adaptate riscurilor reale din piață.</p>
+            </div>
+            <a href="#consultatie" class="practice-link select-area" data-area="Consultanță Contractuală">Solicită consultanță →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proces" class="workflow-section">
+      <div class="container workflow-layout">
+        <div>
+          <div class="section-head" style="margin-bottom: 36px;">
+            <div class="eyebrow">Metodologie</div>
+            <h2>Cum decurge colaborarea în 3 etape clare</h2>
+            <p>Structurăm fiecare mandat cu transparență privind pașii procedurali, termenele și comunicarea periodică.</p>
+          </div>
+          <div class="steps-list">
+            <div class="step-row">
+              <div class="step-num">01.</div>
+              <div>
+                <h3>Analiza inițială confidențială</h3>
+                <p>Examinăm situația de fapt și documentele relevante pentru a identifica poziția juridică reală, termenele critice și eventualele riscuri imediate.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">02.</div>
+              <div>
+                <h3>Strategie juridică &amp; mandat transparent</h3>
+                <p>Prezentăm scenariile de acțiune — negociere amiabilă, revizuire contractuală sau demers în instanță — împreună cu structura clară a onorariului.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">03.</div>
+              <div>
+                <h3>Reprezentare și asistență dedicată</h3>
+                <p>Implementăm strategia agreată, redactăm actele procedurale și vă ținem la curent în fiecare etapă a dosarului sau negocierii.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="workflow-image">
+          <img src="../assets/pascu-detail.jpg" alt="Masa de consultanță juridică în cabinetul Pascu și Asociații" />
+        </div>
+      </div>
+    </section>
+
+    <section id="principii" class="principles-band">
+      <div class="container">
+        <div class="eyebrow">Standard de practică</div>
+        <h2 style="font-family: var(--font-serif); font-size: clamp(1.85rem, 2.8vw, 2.45rem); font-weight: 400; color: #FFFFFF; max-width: 660px; line-height: 1.28;">
+          Principii care guvernează fiecare dosar încredințat
+        </h2>
+        <div class="principles-grid">
+          <div class="principle-item">
+            <h3>Secret profesional absolut</h3>
+            <p>Toate informațiile și înscrisurile transmise beneficiază de confidențialitate deplină conform legislației profesiei de avocat, încă din etapa solicitării inițiale.</p>
+          </div>
+          <div class="principle-item">
+            <h3>Rigoare și realism juridic</h3>
+            <p>Formulăm opinii fundamentate pe textul legii și jurisprudență, oferind evaluări oneste ale șanselor și opțiunilor, fără promisiuni nerealiste.</p>
+          </div>
+          <div class="principle-item">
+            <h3>Promptitudine în decizii critice</h3>
+            <p>În litigii și tranzacții comerciale, respectarea termenelor și claritatea reacției juridice fac diferența. Răspundem structurat și la obiect.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="consultatie">
+      <div class="container consult-grid">
+        <div class="consult-aside">
+          <div class="eyebrow" style="color: var(--gold);">Contact &amp; Consultație</div>
+          <h2>Solicită o discuție juridică confidențială</h2>
+          <p>Descrie pe scurt natura speței sau a proiectului pentru care aveți nevoie de asistență. Revenim prin email pentru a stabili detaliile unei consultații inițiale.</p>
+          <div class="legal-meta">
+            <div class="legal-meta-item">
+              <span>Jurisdicție &amp; Sediu</span>
+              <strong>București, România</strong>
+            </div>
+            <div class="legal-meta-item">
+              <span>Email direct</span>
+              <a href="mailto:avocatflorinpascu@yahoo.com">avocatflorinpascu@yahoo.com</a>
+            </div>
+            <div class="legal-meta-item">
+              <span>Regim de comunicare</span>
+              <strong>Strict confidențial · Pe bază de programare</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="consult-form-card">
+          <form id="legalForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="clientName">Nume / Companie *</label>
+                <input type="text" id="clientName" placeholder="Ex. Alexandru Popescu / Companie SRL" required />
+              </div>
+              <div class="field">
+                <label for="clientEmail">Adresă de email *</label>
+                <input type="email" id="clientEmail" placeholder="nume@companie.ro" required />
+              </div>
+              <div class="field full">
+                <label for="areaSelect">Aria de practică</label>
+                <select id="areaSelect">
+                  <option value="Drept Comercial & Corporate">Drept Comercial &amp; Corporate</option>
+                  <option value="Litigii & Arbitraj">Litigii &amp; Arbitraj</option>
+                  <option value="Drept Civil">Drept Civil</option>
+                  <option value="Drept Imobiliar">Drept Imobiliar</option>
+                  <option value="Dreptul Muncii">Dreptul Muncii</option>
+                  <option value="Consultanță Contractuală">Consultanță Contractuală</option>
+                  <option value="Altă situație juridică">Altă situație juridică</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="caseSummary">Rezumatul solicitării *</label>
+                <textarea id="caseSummary" placeholder="Vă rugăm să prezentați pe scurt contextul juridic și obiectivul dorit..." required></textarea>
+              </div>
+            </div>
+            <div class="form-footer">
+              <p class="confidential-note">Mesajul este tratat în regim de confidențialitate. Transmiterea acestui formular nu instituie automat un contract de asistență juridică.</p>
+              <button type="submit" class="btn btn-navy">Transmite solicitarea</button>
+            </div>
+          </form>
+
+          <div class="confirm-box" id="legalConfirm" role="status" aria-live="polite">
+            <h3>Solicitarea a fost înregistrată</h3>
+            <p>Vă mulțumim. În versiunea finală publicată, mesajul ajunge direct la <strong>avocatflorinpascu@yahoo.com</strong> pentru analiza inițială și programarea consultației.</p>
+            <div class="confirm-details" id="legalConfirmDetails"></div>
+            <button type="button" class="btn btn-navy" id="legalResetBtn">Trimite o nouă solicitare</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <span class="brand-name">Pascu și Asociații</span>
+          <span class="brand-sub">Societate de Avocatură · București</span>
+        </div>
+        <div class="footer-links">
+          <a href="#arii">Arii de practică</a>
+          <a href="#proces">Proces de colaborare</a>
+          <a href="#principii">Principii</a>
+          <a href="mailto:avocatflorinpascu@yahoo.com">avocatflorinpascu@yahoo.com</a>
+        </div>
+      </div>
+      <div class="preview-bar">
+        Variantă demo realizată de Daniel Dorunga · TIDYROX S.R.L. · <a href="mailto:daniel.dorunga@tidyrox.com">daniel.dorunga@tidyrox.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileToggle.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      mobileToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    document.querySelectorAll('.select-area').forEach(link => {
+      link.addEventListener('click', () => {
+        const sel = document.getElementById('areaSelect');
+        if (sel && link.dataset.area) sel.value = link.dataset.area;
+      });
+    });
+
+    const legalForm = document.getElementById('legalForm');
+    const legalConfirm = document.getElementById('legalConfirm');
+    const legalConfirmDetails = document.getElementById('legalConfirmDetails');
+    const legalResetBtn = document.getElementById('legalResetBtn');
+
+    legalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const email = document.getElementById('clientEmail').value.trim();
+      const area = document.getElementById('areaSelect').value;
+      legalConfirmDetails.innerHTML =
+        '<div><strong>Solicitant:</strong> ' + name.replace(/</g, '&lt;') + '</div>' +
+        '<div><strong>Email:</strong> ' + email.replace(/</g, '&lt;') + '</div>' +
+        '<div><strong>Arie de practică:</strong> ' + area + '</div>';
+      legalForm.style.display = 'none';
+      legalConfirm.classList.add('show');
+    });
+
+    legalResetBtn.addEventListener('click', () => {
+      legalForm.reset();
+      legalConfirm.classList.remove('show');
+      legalForm.style.display = 'block';
+    });
+  </script>
+</body>
+</html>

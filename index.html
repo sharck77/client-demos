@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TIDYROX S.R.L. — Demo Websites Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0F141B;
+      --card: #161D27;
+      --border: #253041;
+      --text: #F2F5F9;
+      --muted: #9AA7B8;
+      --accent: #38BDF8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 24px 72px;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    header { margin-bottom: 40px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 { font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 700; margin-bottom: 10px; }
+    header p { color: var(--muted); max-width: 660px; font-size: 0.96rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .thumb {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #0B0F15;
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .card h2 { font-size: 1.2rem; margin-bottom: 6px; }
+    .card p { font-size: 0.88rem; color: var(--muted); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 9px;
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn:hover { background: rgba(56, 189, 248, 0.24); color: #FFFFFF; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F141B'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif' font-size='18'%3ET%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="tag">TIDYROX S.R.L. · Client Previews</div>
+      <h1>5 Bespoke Website Demos</h1>
+      <p>Fiecare pagină este 100% standalone (fără link-uri între firme), cu identitate vizuală proprie și asset-uri locale optimizate. Gata de publicat pe Cloudflare Pages sau GitHub Pages.</p>
+    </header>
+    <div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="./assets/dentosan-hero.jpg" alt="Dentosan M.H preview" /></div>
+        <div class="body">
+          <div>
+            <div class="meta"><span>RO · Stomatologie</span><span>Sector 2, București</span></div>
+            <h2>Dentosan M.H</h2>
+            <p>Clinical luxury (alabaster &amp; deep teal), tab-uri interactive servicii, FAQ, formular programare.</p>
+          </div>
+          <a class="btn" href="./dentosan-mh/">Deschide demo (/dentosan-mh/) →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="./assets/pascu-hero.jpg" alt="Pascu și Asociații preview" /></div>
+        <div class="body">
+          <div>
+            <div class="meta"><span>RO · Avocatură</span><span>București</span></div>
+            <h2>Pascu și Asociații</h2>
+            <p>Navy &amp; antique gold editorial, 6 arii de practică, proces în 3 pași, formular confidențial.</p>
+          </div>
+          <a class="btn" href="./pascu-si-asociatii/">Deschide demo (/pascu-si-asociatii/) →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="./assets/popasul-hero.jpg" alt="Pensiunea Popasul Reginei preview" /></div>
+        <div class="body">
+          <div>
+            <div class="meta"><span>RO · Ospitalitate</span><span>Bran, Brașov</span></div>
+            <h2>Pensiunea Popasul Reginei</h2>
+            <p>Carpathian alpine (deep pine &amp; terracotta), 3 tipuri de camere, rezervare directă fără comision.</p>
+          </div>
+          <a class="btn" href="./popasul-reginei/">Deschide demo (/popasul-reginei/) →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="./assets/briancox-hero.jpg" alt="Dr. Brian Cox Dentistry preview" /></div>
+        <div class="body">
+          <div>
+            <div class="meta"><span>EN · Dentistry</span><span>Fort Collins, CO</span></div>
+            <h2>Dr. Brian Cox Dentistry</h2>
+            <p>Modern Colorado family &amp; cosmetic dentistry (cobalt &amp; warm coral), insurance welcome, FAQ &amp; booking.</p>
+          </div>
+          <a class="btn" href="./brian-cox-dentistry/">Open demo (/brian-cox-dentistry/) →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="./assets/centremills-hero.jpg" alt="Centre Mills Bed & Breakfast preview" /></div>
+        <div class="body">
+          <div>
+            <div class="meta"><span>EN · Bed &amp; Breakfast</span><span>Rebersburg, PA</span></div>
+            <h2>Centre Mills Bed &amp; Breakfast</h2>
+            <p>Heritage Pennsylvania country inn (linen, burgundy &amp; botanical olive), suites, farm breakfast &amp; stay inquiry.</p>
+          </div>
+          <a class="btn" href="./centre-mills-bb/">Open demo (/centre-mills-bb/) →</a>
+        </div>
+      </article>
+    </div>
+    <footer>
+      Daniel Dorunga · TIDYROX S.R.L. · daniel.dorunga@tidyrox.com · Portfolio: https://danieldorunga.ro/en/portfolio
+    </footer>
+  </div>
+</body>
+</html>

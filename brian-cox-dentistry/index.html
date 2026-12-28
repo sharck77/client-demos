@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Brian Cox Dentistry — Family &amp; Cosmetic Dentistry in Fort Collins, CO</title>
+  <meta name="description" content="Gentle, modern family and cosmetic dentistry in Fort Collins, Colorado. Preventive care, cosmetic treatments, restorative implants, and same-day emergency visits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F9FC;
+      --surface: #FFFFFF;
+      --cobalt: #1B3B6F;
+      --cobalt-dark: #12294E;
+      --cobalt-soft: #E8F0F8;
+      --coral: #E07A5F;
+      --coral-hover: #C9654B;
+      --ink: #152238;
+      --muted: #52647A;
+      --border: #DCE6F0;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --font-serif: 'DM Serif Display', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+      gap: 24px;
+    }
+    .brand { display: flex; flex-direction: column; gap: 2px; }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--cobalt);
+      line-height: 1.05;
+    }
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--cobalt); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-coral {
+      background: var(--coral);
+      color: #FFFFFF;
+      box-shadow: 0 10px 22px -10px rgba(224, 122, 95, 0.65);
+    }
+    .btn-coral:hover { background: var(--coral-hover); transform: translateY(-1px); }
+    .btn-cobalt {
+      background: var(--cobalt);
+      color: #FFFFFF;
+    }
+    .btn-cobalt:hover { background: var(--cobalt-dark); }
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--cobalt);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--cobalt);
+      background: var(--cobalt-soft);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      color: var(--cobalt);
+      cursor: pointer;
+    }
+    .mobile-menu {
+      display: none;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 24px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 11px 0;
+      font-weight: 500;
+      color: var(--ink);
+      border-bottom: 1px solid var(--bg);
+    }
+    .mobile-menu .btn { margin-top: 16px; width: 100%; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 88px;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg) 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .pill-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 22px;
+    }
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--coral);
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.55rem, 4.4vw, 3.85rem);
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--cobalt);
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      color: var(--coral);
+      font-style: italic;
+    }
+    .hero-lead {
+      font-size: 1.04rem;
+      color: var(--muted);
+      max-width: 510px;
+      margin-bottom: 32px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 38px;
+    }
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--cobalt);
+    }
+    .hero-trust span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .trust-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(224, 122, 95, 0.14);
+      color: var(--coral);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .hero-media { position: relative; }
+    .hero-photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 26px 56px -24px rgba(27, 59, 111, 0.24);
+      border: 6px solid #FFFFFF;
+      aspect-ratio: 4 / 3.25;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Section base */
+    section { padding: 88px 0; }
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 48px;
+    }
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.2vw, 2.85rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--cobalt);
+      margin-bottom: 12px;
+    }
+    .section-head p { color: var(--muted); font-size: 0.98rem; }
+
+    /* Services 2x2 Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--cobalt);
+      box-shadow: 0 20px 40px -24px rgba(27, 59, 111, 0.2);
+    }
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      margin-bottom: 16px;
+    }
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: var(--cobalt);
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .service-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+    .service-list li::before {
+      content: "• ";
+      color: var(--coral);
+      font-weight: 700;
+    }
+    .service-link {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--coral);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding-top: 14px;
+      border-top: 1px solid var(--bg);
+    }
+    .service-link:hover { color: var(--cobalt); }
+
+    /* New Patients & Insurance Band */
+    .insurance-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .ins-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .ins-photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3.2;
+    }
+    .ins-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .ins-highlights {
+      display: grid;
+      gap: 16px;
+      margin: 26px 0 30px;
+    }
+    .ins-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 16px 18px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .ins-item strong { display: block; font-size: 0.94rem; color: var(--cobalt); margin-bottom: 3px; }
+    .ins-item p { font-size: 0.86rem; color: var(--muted); }
+
+    /* 3-Step First Visit */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+    }
+    .step-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(224, 122, 95, 0.13);
+      color: var(--coral);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .step-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 400;
+      color: var(--cobalt);
+      margin-bottom: 10px;
+    }
+    .step-card p { font-size: 0.9rem; color: var(--muted); }
+
+    /* FAQ */
+    .faq-section {
+      background: var(--cobalt-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 52px;
+      align-items: start;
+    }
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 22px;
+      text-align: left;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--cobalt);
+      cursor: pointer;
+    }
+    .faq-icon {
+      flex: 0 0 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--coral);
+      color: #FFFFFF;
+    }
+    .faq-a {
+      display: none;
+      padding: 0 22px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Appointment Section */
+    .appt-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      box-shadow: 0 24px 48px -28px rgba(27, 59, 111, 0.22);
+    }
+    .appt-aside {
+      background: var(--cobalt);
+      color: #FFFFFF;
+      padding: 46px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .appt-aside h2 {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 400;
+      line-height: 1.16;
+      margin-bottom: 14px;
+    }
+    .appt-aside p { color: rgba(255, 255, 255, 0.82); font-size: 0.94rem; }
+    .appt-meta {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 22px;
+      display: grid;
+      gap: 14px;
+    }
+    .appt-meta-item span {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #F3B3A1;
+      margin-bottom: 3px;
+    }
+    .appt-meta-item strong, .appt-meta-item a { font-size: 0.94rem; color: #FFFFFF; font-weight: 600; }
+
+    .appt-form-wrap { padding: 46px 42px; }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 0.82rem; font-weight: 600; color: var(--cobalt); }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--cobalt);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 98px; resize: vertical; }
+    .form-foot {
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .form-note { font-size: 0.78rem; color: var(--muted); max-width: 290px; }
+
+    .confirm-box {
+      display: none;
+      padding: 28px;
+      background: var(--cobalt-soft);
+      border: 1px solid var(--cobalt);
+      border-radius: 14px;
+    }
+    .confirm-box.show { display: block; }
+    .confirm-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      color: var(--cobalt);
+      margin-bottom: 10px;
+    }
+    .confirm-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+    .confirm-summary {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.86rem;
+      color: var(--ink);
+      margin-bottom: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--cobalt-dark);
+      color: rgba(255, 255, 255, 0.74);
+      padding: 40px 0 26px;
+    }
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; font-size: 0.86rem; }
+    .footer-links a:hover { color: #FFFFFF; }
+    .preview-bar {
+      padding-top: 18px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.62);
+    }
+    .preview-bar a { color: #F3B3A1; }
+
+    @media (max-width: 960px) {
+      .nav-links, .header-cta { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .hero-grid, .services-grid, .ins-grid, .steps-grid, .faq-grid, .appt-card, .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 40px 0 64px; }
+      .appt-aside, .appt-form-wrap { padding: 32px 24px; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231B3B6F'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif' font-size='18'%3EB%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Dr. Brian Cox Dentistry</span>
+        <span class="brand-sub">Fort Collins, Colorado</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#new-patients">New Patients</a></li>
+          <li><a href="#first-visit">First Visit</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a href="#appointment" class="btn btn-coral header-cta">Request Appointment</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#new-patients">New Patients</a>
+      <a href="#first-visit">First Visit</a>
+      <a href="#faq">FAQ</a>
+      <a href="#appointment" class="btn btn-coral">Request Appointment</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-eyebrow"><span class="pill-dot"></span> Accepting New Patients in Fort Collins, CO</div>
+          <h1>Gentle, Modern Dentistry in <em>Fort Collins</em></h1>
+          <p class="hero-lead">
+            Thoughtful preventive, cosmetic, and restorative care for the whole family — delivered in a calm, welcoming practice where you never feel rushed and every option is explained clearly.
+          </p>
+          <div class="hero-actions">
+            <a href="#appointment" class="btn btn-coral">Request an Appointment</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+          <div class="hero-trust">
+            <span><span class="trust-check">✓</span> Family &amp; Cosmetic Care</span>
+            <span><span class="trust-check">✓</span> Insurance Friendly</span>
+            <span><span class="trust-check">✓</span> Same-Day Urgent Visits</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-photo">
+            <img src="../assets/briancox-hero.jpg" alt="Sunlit reception area at Dr. Brian Cox Dentistry in Fort Collins" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">Comprehensive Care</div>
+          <h2>Everything your smile needs, under one roof</h2>
+          <p>From routine cleanings to natural-looking restorations and urgent relief, our care is tailored around comfort and long-term oral health.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div>
+              <div class="service-icon">01</div>
+              <h3>Preventive &amp; Family Care</h3>
+              <p>Proactive cleanings and thorough exams designed to catch small concerns early and keep smiles healthy at every age.</p>
+              <ul class="service-list">
+                <li>Gentle routine cleanings &amp; digital diagnostics</li>
+                <li>Oral cancer screenings &amp; gum health monitoring</li>
+                <li>Preventive care for children, teens, and adults</li>
+              </ul>
+            </div>
+            <a href="#appointment" class="service-link pick-service" data-service="Preventive & Family Care">Book Preventive Care →</a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">02</div>
+              <h3>Cosmetic Dentistry</h3>
+              <p>Conservative, natural-looking enhancements that brighten and balance your smile without looking overdone.</p>
+              <ul class="service-list">
+                <li>Professional in-office &amp; take-home whitening</li>
+                <li>Custom porcelain veneers &amp; esthetic bonding</li>
+                <li>Personalized smile consultations</li>
+              </ul>
+            </div>
+            <a href="#appointment" class="service-link pick-service" data-service="Cosmetic Dentistry">Book Cosmetic Consultation →</a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">03</div>
+              <h3>Restorative &amp; Implants</h3>
+              <p>Durable, comfortable restorations built to match your natural teeth and restore confident chewing and speaking.</p>
+              <ul class="service-list">
+                <li>Tooth-colored fillings &amp; custom ceramic crowns</li>
+                <li>Dental implant restorations &amp; fixed bridges</li>
+                <li>Long-term bite stability &amp; comfort</li>
+              </ul>
+            </div>
+            <a href="#appointment" class="service-link pick-service" data-service="Restorative & Implants">Book Restorative Visit →</a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">04</div>
+              <h3>Same-Day Emergency Care</h3>
+              <p>Sudden toothache, chipped tooth, or lost crown? We prioritize urgent dental concerns to get you out of discomfort quickly.</p>
+              <ul class="service-list">
+                <li>Prompt evaluation for acute pain or swelling</li>
+                <li>Broken tooth &amp; crown repair</li>
+                <li>Clear next steps with zero panic</li>
+              </ul>
+            </div>
+            <a href="#appointment" class="service-link pick-service" data-service="Same-Day Emergency Care">Request Urgent Visit →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="new-patients" class="insurance-section">
+      <div class="container ins-grid">
+        <div class="ins-photo">
+          <img src="../assets/briancox-care.jpg" alt="Modern dental treatment room at Dr. Brian Cox Dentistry" />
+        </div>
+        <div>
+          <div class="section-label">New Patients &amp; Insurance Welcome</div>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.7rem); font-weight: 400; color: var(--cobalt); line-height: 1.15; margin-bottom: 14px;">
+            Dentistry that respects your comfort, time, and budget
+          </h2>
+          <p style="color: var(--muted);">
+            Whether it has been six months or several years since your last checkup, you will always be met with kindness, clear explanations, and transparent costs.
+          </p>
+          <div class="ins-highlights">
+            <div class="ins-item">
+              <span class="trust-check" style="margin-top: 2px;">✓</span>
+              <div>
+                <strong>Insurance Verification &amp; Filing</strong>
+                <p>We work with most major PPO dental insurance plans and gladly help verify your benefits before treatment begins.</p>
+              </div>
+            </div>
+            <div class="ins-item">
+              <span class="trust-check" style="margin-top: 2px;">✓</span>
+              <div>
+                <strong>Upfront Written Estimates</strong>
+                <p>No billing surprises — we walk through every recommended option and estimated out-of-pocket cost ahead of time.</p>
+              </div>
+            </div>
+            <div class="ins-item">
+              <span class="trust-check" style="margin-top: 2px;">✓</span>
+              <div>
+                <strong>Judgment-Free, Unhurried Care</strong>
+                <p>Nervous about dental visits? Let us know when you book so we can take extra care to keep you relaxed.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#appointment" class="btn btn-cobalt">Schedule Your First Visit</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="first-visit">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">Your First Visit</div>
+          <h2>Three simple steps to a healthier smile</h2>
+          <p>We keep your first appointment relaxed, informative, and tailored to what matters most to you.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-badge">Step 01</span>
+            <h3>Warm Welcome &amp; Conversation</h3>
+            <p>We start by listening to your goals, any areas of sensitivity, and your health history so your care is personalized from day one.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Step 02</span>
+            <h3>Thorough, Gentle Exam</h3>
+            <p>Using modern digital imaging and a careful exam, we review your teeth and gums together and answer every question along the way.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Step 03</span>
+            <h3>Clear, Pressure-Free Plan</h3>
+            <p>You leave with a straightforward summary of your oral health, priority recommendations, and transparent scheduling options.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="container faq-grid">
+        <div>
+          <div class="section-label">Common Questions</div>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.6rem); font-weight: 400; color: var(--cobalt); line-height: 1.15; margin-bottom: 14px;">
+            Helpful answers before you visit
+          </h2>
+          <p style="color: var(--muted); margin-bottom: 24px;">
+            Have a question about insurance, a specific procedure, or an urgent toothache? Reach out anytime using our request form.
+          </p>
+          <a href="#appointment" class="btn btn-outline">Ask a Question</a>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" aria-expanded="true">
+              <span>Are you currently accepting new patients in Fort Collins?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              Yes! We warmly welcome new individuals and families from Fort Collins and surrounding Northern Colorado communities. Simply request an appointment below and we will follow up with available times.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Do you accept dental insurance?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              We work with most major PPO dental insurance plans and submit claims on your behalf. Share your provider in your appointment request if you would like us to check your coverage ahead of your visit.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>What if I have dental anxiety or haven't visited in a while?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              You are always in a judgment-free space here. Let us know when booking — we move at your pace, explain everything before we begin, and focus on making your visit as calm and comfortable as possible.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Can I be seen quickly for a dental emergency?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              We set aside time for urgent dental issues such as sudden toothaches, broken teeth, or lost restorations. Select "Same-Day Emergency Care" in the form below so we can prioritize your request.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="appointment">
+      <div class="container">
+        <div class="appt-card">
+          <div class="appt-aside">
+            <div>
+              <div class="section-label" style="color: #F3B3A1;">Schedule Online</div>
+              <h2>Request your appointment</h2>
+              <p>Tell us how we can help and when you prefer to visit. Our team will follow up promptly by email to confirm your appointment time.</p>
+            </div>
+            <div class="appt-meta">
+              <div class="appt-meta-item">
+                <span>Location</span>
+                <strong>Fort Collins, Colorado</strong>
+              </div>
+              <div class="appt-meta-item">
+                <span>Direct Email</span>
+                <a href="mailto:briancoxdentistry@gmail.com">briancoxdentistry@gmail.com</a>
+              </div>
+              <div class="appt-meta-item">
+                <span>Appointments</span>
+                <strong>New &amp; Returning Patients Welcome</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="appt-form-wrap">
+            <form id="dentalForm">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="ptName">Full Name *</label>
+                  <input type="text" id="ptName" placeholder="e.g., Sarah Miller" required />
+                </div>
+                <div class="field">
+                  <label for="ptEmail">Email Address *</label>
+                  <input type="email" id="ptEmail" placeholder="name@example.com" required />
+                </div>
+                <div class="field">
+                  <label for="ptStatus">Patient Status</label>
+                  <select id="ptStatus">
+                    <option value="New Patient">New Patient</option>
+                    <option value="Returning Patient">Returning Patient</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="ptService">Reason for Visit</label>
+                  <select id="ptService">
+                    <option value="Preventive & Family Care">Preventive &amp; Family Care</option>
+                    <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                    <option value="Restorative & Implants">Restorative &amp; Implants</option>
+                    <option value="Same-Day Emergency Care">Same-Day Emergency Care</option>
+                    <option value="General Consultation">General Consultation</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="ptTime">Preferred Time of Day</label>
+                  <select id="ptTime">
+                    <option value="Morning (8:00 AM – 11:30 AM)">Morning (8:00 AM – 11:30 AM)</option>
+                    <option value="Midday (11:30 AM – 2:30 PM)">Midday (11:30 AM – 2:30 PM)</option>
+                    <option value="Afternoon (2:30 PM – 5:00 PM)">Afternoon (2:30 PM – 5:00 PM)</option>
+                    <option value="First Available">First Available</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="ptNotes">Additional Notes (Optional)</label>
+                  <textarea id="ptNotes" placeholder="Share any questions, insurance provider, or preferred days of the week..."></textarea>
+                </div>
+              </div>
+              <div class="form-foot">
+                <p class="form-note">Please avoid sharing sensitive medical details in this form. We will confirm your time directly.</p>
+                <button type="submit" class="btn btn-coral">Send Request</button>
+              </div>
+            </form>
+
+            <div class="confirm-box" id="dentalConfirm" role="status" aria-live="polite">
+              <h3>Appointment Request Received</h3>
+              <p>Thank you! On the live site, this request is routed directly to <strong>briancoxdentistry@gmail.com</strong> so the office can confirm your visit.</p>
+              <div class="confirm-summary" id="dentalSummary"></div>
+              <button type="button" class="btn btn-cobalt" id="dentalReset">Submit Another Request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <span class="brand-name" style="color: #FFFFFF;">Dr. Brian Cox Dentistry</span>
+          <span class="brand-sub" style="color: #F3B3A1;">Fort Collins, Colorado</span>
+        </div>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#new-patients">New Patients</a>
+          <a href="#first-visit">First Visit</a>
+          <a href="mailto:briancoxdentistry@gmail.com">briancoxdentistry@gmail.com</a>
+        </div>
+      </div>
+      <div class="preview-bar">
+        Website preview crafted by Daniel Dorunga · TIDYROX S.R.L. · <a href="mailto:daniel.dorunga@tidyrox.com">daniel.dorunga@tidyrox.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileToggle.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      mobileToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    document.querySelectorAll('.pick-service').forEach(a => {
+      a.addEventListener('click', () => {
+        const sel = document.getElementById('ptService');
+        if (sel && a.dataset.service) sel.value = a.dataset.service;
+      });
+    });
+
+    document.querySelectorAll('.faq-q').forEach(q => {
+      q.addEventListener('click', () => {
+        const item = q.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          q.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    const dentalForm = document.getElementById('dentalForm');
+    const dentalConfirm = document.getElementById('dentalConfirm');
+    const dentalSummary = document.getElementById('dentalSummary');
+    const dentalReset = document.getElementById('dentalReset');
+
+    dentalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('ptName').value.trim();
+      const email = document.getElementById('ptEmail').value.trim();
+      const status = document.getElementById('ptStatus').value;
+      const service = document.getElementById('ptService').value;
+      const time = document.getElementById('ptTime').value;
+      dentalSummary.innerHTML =
+        '<div><strong>Patient:</strong> ' + name.replace(/</g, '&lt;') + ' (' + status + ')</div>' +
+        '<div><strong>Email:</strong> ' + email.replace(/</g, '&lt;') + '</div>' +
+        '<div><strong>Visit Type:</strong> ' + service + '</div>' +
+        '<div><strong>Preferred Time:</strong> ' + time + '</div>';
+      dentalForm.style.display = 'none';
+      dentalConfirm.classList.add('show');
+    });
+
+    dentalReset.addEventListener('click', () => {
+      dentalForm.reset();
+      dentalConfirm.classList.remove('show');
+      dentalForm.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
