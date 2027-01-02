@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Baking Boutique by Lexington Cake Lady — Custom Cakes &amp; Treats in Lexington, KY</title>
+  <meta name="description" content="Custom cakes, cupcakes, cookies, chocolate covered treats, private parties, and cake decorating classes at 309 N Ashland Ave Suite 150, Lexington, KY." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #FFF9F5;
+      --surface: #FFFFFF;
+      --cocoa: #462333;
+      --cocoa-deep: #321623;
+      --berry: #D4657F;
+      --berry-dark: #B94E68;
+      --blush: #FCEBF0;
+      --ink: #38232D;
+      --muted: #785B68;
+      --border: #F2DCE3;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    .ribbon {
+      background: var(--cocoa);
+      color: #FCEBF0;
+      text-align: center;
+      font-size: 0.84rem;
+      padding: 9px 16px;
+      letter-spacing: 0.02em;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 249, 245, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 16px;
+    }
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--cocoa);
+    }
+    .brand span {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--berry);
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.94rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .nav-links a:hover { color: var(--cocoa); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-berry { background: var(--berry); color: #FFFFFF; box-shadow: 0 10px 24px rgba(212, 101, 127, 0.28); }
+    .btn-berry:hover { background: var(--berry-dark); transform: translateY(-1px); }
+    .btn-cocoa { background: var(--cocoa); color: #FFFFFF; }
+    .btn-cocoa:hover { background: var(--cocoa-deep); transform: translateY(-1px); }
+    .btn-outline { border: 1.5px solid var(--cocoa); color: var(--cocoa); background: transparent; }
+    .btn-outline:hover { background: var(--blush); }
+
+    /* Hero */
+    .hero { padding: 60px 0 84px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 54px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--blush);
+      color: var(--cocoa);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 4.6vw, 3.7rem);
+      line-height: 1.1;
+      color: var(--cocoa);
+      margin-bottom: 18px;
+    }
+    h1 em { color: var(--berry); font-style: italic; font-weight: 500; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 28px; max-width: 500px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .notice-pill {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .notice-pill strong { color: var(--cocoa); }
+    .hero-frame {
+      position: relative;
+    }
+    .hero-img {
+      width: 100%;
+      height: 490px;
+      object-fit: cover;
+      border-radius: 28px;
+      box-shadow: 0 24px 54px rgba(70, 35, 51, 0.14);
+    }
+
+    /* Offerings */
+    section { padding: 76px 0; }
+    .sec-head { text-align: center; max-width: 640px; margin: 0 auto 44px; }
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--berry);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+      color: var(--cocoa);
+      line-height: 1.16;
+      margin-bottom: 10px;
+    }
+    .sec-head p { color: var(--muted); }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .treat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .treat-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(70, 35, 51, 0.08); }
+    .treat-emoji {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      background: var(--blush);
+      display: grid;
+      place-items: center;
+      font-size: 1.6rem;
+      margin: 0 auto 16px;
+    }
+    .treat-card h3 {
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      color: var(--cocoa);
+      margin-bottom: 8px;
+    }
+    .treat-card p { font-size: 0.92rem; color: var(--muted); }
+
+    /* Classes & Parties Split */
+    .boutique-band {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+    }
+    .boutique-band img { width: 100%; height: 100%; min-height: 360px; object-fit: cover; }
+    .boutique-copy { padding: 48px; display: flex; flex-direction: column; justify-content: center; }
+    .boutique-copy p { color: var(--muted); margin: 14px 0 22px; }
+    .hours-box {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 24px;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.94rem;
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-row span { color: var(--muted); }
+    .hours-row strong { color: var(--cocoa); text-align: right; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 34px 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .concept-badge {
+      background: var(--blush);
+      color: var(--cocoa);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .boutique-band { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+      .hero-img { height: 340px; }
+      .boutique-copy { padding: 32px 24px; }
+    }
+    @media (max-width: 600px) {
+      .grid-4 { grid-template-columns: 1fr; }
+      .hours-row { flex-direction: column; gap: 2px; }
+      .hours-row strong { text-align: left; }
+      .hero { padding: 40px 0 56px; }
+      section { padding: 52px 0; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23D4657F%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27sans-serif%27 font-size=%2718%27 font-weight=%27700%27>L</text></svg>" />
+</head>
+<body>
+  <div class="ribbon">
+    The Baking Boutique · 309 N Ashland Ave, Suite 150, Lexington, KY · Please allow 48 hours notice for custom cake orders
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        Lexington Cake Lady
+        <span>The Baking Boutique</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#treats">What We Bake</a>
+        <a href="#classes">Parties &amp; Classes</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+      <a href="https://linktr.ee/lexingtoncakelady" target="_blank" rel="noopener" class="btn btn-berry">Order Inquiry</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Lexington, KY · By Rebecca Woodruff (@lexingtoncakelady)</div>
+          <h1>Custom cakes &amp; sweet moments, crafted <em>from scratch</em></h1>
+          <p>
+            Welcome to The Baking Boutique by Lexington Cake Lady — your neighborhood destination on N Ashland Ave for custom celebration cakes, cupcakes, cookies, chocolate-covered treats, and Sunday decorating classes.
+          </p>
+          <div class="hero-actions">
+            <a href="https://linktr.ee/lexingtoncakelady" target="_blank" rel="noopener" class="btn btn-berry">Custom Order Inquiry</a>
+            <a href="mailto:Lexingtoncakelady@gmail.com" class="btn btn-outline">Email the Boutique</a>
+          </div>
+          <div class="notice-pill">
+            <strong>Custom Cake Notice:</strong> Please allow at least 48 hours for custom cake inquiries.
+          </div>
+        </div>
+        <div class="hero-frame">
+          <img class="hero-img" src="../assets/batch2/baking-hero.jpg" alt="Handcrafted custom celebration cake" />
+        </div>
+      </div>
+    </section>
+
+    <section id="treats">
+      <div class="container">
+        <div class="sec-head">
+          <div class="eyebrow">Sweet Creations</div>
+          <h2>Baked for birthdays, weddings &amp; everyday celebrations</h2>
+          <p>Stop by The Baking Boutique on N Ashland Ave or send a custom inquiry for your next event.</p>
+        </div>
+        <div class="grid-4">
+          <article class="treat-card">
+            <div class="treat-emoji">🎂</div>
+            <h3>Custom Cakes</h3>
+            <p>Tailored celebration cakes designed for birthdays, showers, graduations, and milestones across Lexington.</p>
+          </article>
+          <article class="treat-card">
+            <div class="treat-emoji">🧁</div>
+            <h3>Cupcakes</h3>
+            <p>Freshly baked cupcakes finished with signature buttercream swirls — ideal for parties and office treats.</p>
+          </article>
+          <article class="treat-card">
+            <div class="treat-emoji">🍫</div>
+            <h3>Chocolate Treats</h3>
+            <p>Hand-dipped chocolate covered treats and custom cookies crafted to match your celebration palette.</p>
+          </article>
+          <article class="treat-card">
+            <div class="treat-emoji">✨</div>
+            <h3>Decorating Classes</h3>
+            <p>Sundays at the boutique are reserved for private parties and hands-on cake decorating classes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="classes">
+      <div class="container">
+        <div class="boutique-band" id="visit">
+          <img src="../assets/batch2/baking-treats.jpg" alt="Assorted boutique cupcakes and pastries" />
+          <div class="boutique-copy">
+            <div class="eyebrow">Visit The Baking Boutique</div>
+            <h2>309 N Ashland Ave, Suite 150, Lexington</h2>
+            <p>
+              Drop in Wednesday through Saturday for fresh boutique treats, or reserve a Sunday slot for a private party or cake decorating class.
+            </p>
+            <div class="hours-box">
+              <div class="hours-row"><span>Wednesday – Friday</span><strong>10:00 AM – 4:00 PM</strong></div>
+              <div class="hours-row"><span>Saturday</span><strong>10:00 AM – 2:00 PM</strong></div>
+              <div class="hours-row"><span>Sunday</span><strong>Private Parties &amp; Decorating Classes</strong></div>
+              <div class="hours-row"><span>Email</span><strong><a href="mailto:Lexingtoncakelady@gmail.com">Lexingtoncakelady@gmail.com</a></strong></div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a href="https://linktr.ee/lexingtoncakelady" target="_blank" rel="noopener" class="btn btn-cocoa">Submit Custom Inquiry</a>
+              <a href="https://www.instagram.com/lexingtoncakelady/" target="_blank" rel="noopener" class="btn btn-outline">@lexingtoncakelady</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2027 The Baking Boutique by Lexington Cake Lady · 309 N Ashland Ave Suite 150, Lexington, KY</div>
+      <div class="concept-badge">Concept by <a href="https://tidyrox.com" target="_blank" rel="noopener">TIDYROX</a></div>
+    </div>
+  </footer>
+</body>
+</html>

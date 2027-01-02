@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salon Beauty Colours — Coafor, Epilare Definitivă &amp; Cosmetică · Berceni, București</title>
+  <meta name="description" content="Salon Beauty Colours, Bd. Alexandru Obregia nr. 8, Sector 4, București. Evaluat 4,96★ din 1.276 recenzii pe MERO. Coafor, vopsit, epilare definitivă, cosmetică și manichiură." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FBF6F3;
+      --surface: #FFFFFF;
+      --plum: #2E1924;
+      --plum-soft: #4A2B3B;
+      --rose: #B97269;
+      --rose-light: #F3E4E0;
+      --ink: #24181E;
+      --muted: #6A5860;
+      --border: #EADCD6;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(251, 246, 243, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 16px;
+    }
+    .logo {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--plum);
+      letter-spacing: 0.02em;
+    }
+    .logo span { color: var(--rose); font-style: italic; }
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--plum); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-plum { background: var(--plum); color: #FFFFFF; }
+    .btn-plum:hover { background: var(--plum-soft); transform: translateY(-1px); }
+    .btn-rose { background: var(--rose); color: #FFFFFF; }
+    .btn-rose:hover { background: #9F5D54; transform: translateY(-1px); }
+    .btn-ghost { border: 1px solid var(--plum); color: var(--plum); background: transparent; }
+    .btn-ghost:hover { background: var(--rose-light); }
+
+    /* Hero */
+    .hero { padding: 56px 0 84px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 54px;
+      align-items: center;
+    }
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--rose-light);
+      color: var(--plum);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.6rem, 5vw, 4.1rem);
+      line-height: 1.06;
+      color: var(--plum);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 em { color: var(--rose); font-style: italic; font-weight: 500; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 28px; max-width: 500px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .hero-meta strong { display: block; color: var(--plum); font-size: 1.05rem; }
+    .hero-gallery {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 16px;
+      align-items: end;
+    }
+    .hero-gallery img {
+      width: 100%;
+      object-fit: cover;
+      border-radius: 22px;
+      box-shadow: 0 20px 44px rgba(46, 25, 36, 0.12);
+    }
+    .hero-gallery .main-img { height: 470px; }
+    .hero-gallery .side-img { height: 340px; }
+
+    /* Services & Pricing Tabs */
+    section { padding: 76px 0; }
+    .sec-title { text-align: center; max-width: 640px; margin: 0 auto 44px; }
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--rose);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.6vw, 2.9rem);
+      color: var(--plum);
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+    .sec-title p { color: var(--muted); }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .price-card:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(46, 25, 36, 0.08); }
+    .price-card.featured {
+      background: var(--plum);
+      color: #FBF6F3;
+      border-color: var(--plum);
+    }
+    .price-card.featured p, .price-card.featured .dur { color: #DECED4; }
+    .tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--rose-light);
+      color: var(--plum);
+      margin-bottom: 14px;
+      align-self: flex-start;
+    }
+    .price-card.featured .tag { background: var(--rose); color: #FFFFFF; }
+    .price-card h3 {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+    .price {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--rose);
+      margin: 10px 0 8px;
+    }
+    .price-card.featured .price { color: #F5C3BC; }
+    .dur { font-size: 0.86rem; color: var(--muted); margin-bottom: 12px; }
+    .price-card p { font-size: 0.92rem; color: var(--muted); }
+
+    /* Hair & Complete Services List */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 34px;
+    }
+    .panel h3 {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      color: var(--plum);
+      margin-bottom: 18px;
+    }
+    .menu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .menu-row:last-child { border-bottom: none; }
+    .menu-row strong { color: var(--plum); font-size: 0.98rem; }
+    .menu-row span { color: var(--muted); font-size: 0.86rem; display: block; }
+    .menu-price { font-weight: 700; color: var(--rose); white-space: nowrap; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .chip {
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--plum);
+    }
+
+    /* Location & Hours */
+    .visit-band {
+      background: var(--plum);
+      color: #FBF6F3;
+      border-radius: 26px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .visit-band h2 { color: #FFFFFF; }
+    .hours-list { list-style: none; margin-top: 18px; display: grid; gap: 10px; }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+      font-size: 0.95rem;
+    }
+    .hours-list li:last-child { border-bottom: none; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 34px 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .concept-badge {
+      background: var(--rose-light);
+      color: var(--plum);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .two-col, .visit-band { grid-template-columns: 1fr; }
+      .price-grid { grid-template-columns: 1fr 1fr; }
+      .hero-gallery .main-img { height: 340px; }
+      .hero-gallery .side-img { height: 260px; }
+      .nav-links { display: none; }
+      .visit-band { padding: 32px 24px; }
+    }
+    @media (max-width: 600px) {
+      .price-grid, .hero-gallery { grid-template-columns: 1fr; }
+      .hero-gallery .side-img { display: none; }
+      .hero { padding: 36px 0 56px; }
+      section { padding: 52px 0; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%232E1924%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27sans-serif%27 font-size=%2718%27 font-weight=%27700%27>B</text></svg>" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">Beauty <span>Colours</span></a>
+      <nav class="nav-links">
+        <a href="#epilare">Epilare definitivă</a>
+        <a href="#coafor">Coafor &amp; Servicii</a>
+        <a href="#contact">Program &amp; Locație</a>
+      </nav>
+      <a href="https://mero.ro/p/beauty-colors" target="_blank" rel="noopener" class="btn btn-plum">Programează-te online</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="rating-pill">★ 4,96 din 1.276 evaluări pe MERO · Berceni, Sector 4</div>
+          <h1>Frumusețe rafinată, <em>la tine</em> în cartier</h1>
+          <p>
+            Salonul Beauty Colours de pe Bulevardul Alexandru Obregia nr. 8 reunește servicii complete de coafor, epilare definitivă, cosmetică, manichiură și make-up, cu programare rapidă online sau telefonică.
+          </p>
+          <div class="hero-cta">
+            <a href="https://mero.ro/p/beauty-colors" target="_blank" rel="noopener" class="btn btn-rose">Rezervă pe MERO</a>
+            <a href="tel:+40771740529" class="btn btn-ghost">Sună: 0771 740 529</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>4,96 ★</strong><span>1.276 recenzii verificate</span></div>
+            <div><strong>7 zile / săpt.</strong><span>Inclusiv sâmbătă și duminică</span></div>
+            <div><strong>Obregia nr. 8</strong><span>Berceni, Sector 4, București</span></div>
+          </div>
+        </div>
+        <div class="hero-gallery">
+          <img class="main-img" src="../assets/batch2/beauty-hero.jpg" alt="Interior luminos de salon de înfrumusețare" />
+          <img class="side-img" src="../assets/batch2/beauty-detail.jpg" alt="Coafură și îngrijire profesională a părului" />
+        </div>
+      </div>
+    </section>
+
+    <section id="epilare">
+      <div class="container">
+        <div class="sec-title">
+          <div class="eyebrow">Abonamente Epilare Definitivă</div>
+          <h2>Pachete de 6 ședințe, clare și transparente</h2>
+          <p>Tarife reale publicate de Beauty Colours pe MERO — alege pachetul potrivit zonelor tale și rezervă direct online.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card featured">
+            <div>
+              <span class="tag">Cel mai complet</span>
+              <h3>Abonament De Luxe</h3>
+              <div class="price">2.190 lei</div>
+              <div class="dur">6 ședințe · 1 h 10 min / ședință</div>
+              <p>Tot corpul. Se poate achita în 3 rate.</p>
+            </div>
+          </article>
+          <article class="price-card">
+            <div>
+              <span class="tag">6 ședințe</span>
+              <h3>Abonament Gold</h3>
+              <div class="price">1.680 lei</div>
+              <div class="dur">1 h / ședință</div>
+              <p>Picioare total, brațe total, inghinal, interfesieri și axilă.</p>
+            </div>
+          </article>
+          <article class="price-card">
+            <div>
+              <span class="tag">6 ședințe</span>
+              <h3>Abonament Star</h3>
+              <div class="price">1.490 lei</div>
+              <div class="dur">50 min / ședință</div>
+              <p>Axilă, inghinal și picioare total.</p>
+            </div>
+          </article>
+          <article class="price-card">
+            <div>
+              <span class="tag">6 ședințe</span>
+              <h3>Abonament Lady</h3>
+              <div class="price">1.390 lei</div>
+              <div class="dur">40 min / ședință</div>
+              <p>Picioare total și inghinal.</p>
+            </div>
+          </article>
+          <article class="price-card">
+            <div>
+              <span class="tag">6 ședințe</span>
+              <h3>Abonament Summer</h3>
+              <div class="price">1.290 lei</div>
+              <div class="dur">55 min / ședință</div>
+              <p>Picioare total, axilă și brațe total.</p>
+            </div>
+          </article>
+          <article class="price-card">
+            <div>
+              <span class="tag">6 ședințe</span>
+              <h3>Abonament Silver</h3>
+              <div class="price">990 lei</div>
+              <div class="dur">45 min / ședință</div>
+              <p>Axilă, inghinal și interfesieri.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="coafor">
+      <div class="container two-col">
+        <div class="panel">
+          <h3>Coafor &amp; Tuns Damă</h3>
+          <div class="menu-row">
+            <div><strong>Tuns Damă</strong><span>30 min</span></div>
+            <div class="menu-price">55 – 70 lei</div>
+          </div>
+          <div class="menu-row">
+            <div><strong>Tuns Damă Schimbare Look</strong><span>50 min</span></div>
+            <div class="menu-price">75 lei</div>
+          </div>
+          <div class="menu-row">
+            <div><strong>Tuns Bob</strong><span>1 h</span></div>
+            <div class="menu-price">75 lei</div>
+          </div>
+          <div class="menu-row">
+            <div><strong>Tuns Breton</strong><span>10 min</span></div>
+            <div class="menu-price">25 lei</div>
+          </div>
+          <p style="font-size:0.84rem; color:var(--muted); margin-top:16px;">
+            Lista completă de servicii și intervale libere este disponibilă pe pagina salonului de pe MERO.
+          </p>
+        </div>
+        <div class="panel">
+          <h3>Servicii complete în salon</h3>
+          <p style="color:var(--muted); margin-bottom:14px;">
+            La Beauty Colours găsești sub același acoperiș toate serviciile esențiale de îngrijire și styling:
+          </p>
+          <div class="chips">
+            <span class="chip">Coafor</span>
+            <span class="chip">Vopsit</span>
+            <span class="chip">Epilare definitivă</span>
+            <span class="chip">Cosmetică</span>
+            <span class="chip">Manichiură &amp; Pedichiură</span>
+            <span class="chip">Make-up</span>
+            <span class="chip">Frizerie</span>
+            <span class="chip">Extensii păr</span>
+            <span class="chip">Extensii gene fir cu fir</span>
+          </div>
+          <div style="margin-top:26px;">
+            <a href="https://mero.ro/p/beauty-colors" target="_blank" rel="noopener" class="btn btn-plum">Vezi toate serviciile pe MERO</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="visit-band">
+          <div>
+            <div class="eyebrow" style="color:#F0B5AC;">Vizitează-ne în Berceni</div>
+            <h2>Bd. Alexandru Obregia nr. 8, Sector 4, București</h2>
+            <p style="color:#DECED4; margin:14px 0 24px;">
+              Te așteptăm în fiecare zi a săptămânii. Rezervă direct pe MERO sau sună-ne pentru detalii despre pachete și disponibilitate.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a href="tel:+40771740529" class="btn btn-rose">0771 740 529</a>
+              <a href="mailto:beauty.colours@yahoo.com" class="btn" style="background:rgba(255,255,255,0.12); color:#FFF;">beauty.colours@yahoo.com</a>
+            </div>
+          </div>
+          <div>
+            <h3 style="font-family:var(--serif); font-size:1.55rem; color:#FFFFFF;">Program de funcționare</h3>
+            <ul class="hours-list">
+              <li><span>Luni</span><strong>10:00 – 21:00</strong></li>
+              <li><span>Marți – Vineri</span><strong>09:00 – 21:00</strong></li>
+              <li><span>Sâmbătă</span><strong>09:00 – 20:00</strong></li>
+              <li><span>Duminică</span><strong>09:00 – 14:00</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2027 Salon Beauty Colours · Bd. Alexandru Obregia nr. 8, București</div>
+      <div class="concept-badge">Concept by <a href="https://tidyrox.com" target="_blank" rel="noopener">TIDYROX</a></div>
+    </div>
+  </footer>
+</body>
+</html>

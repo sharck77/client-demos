@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praxis Vetlife — Cabinet Veterinar, Sector 2, București</title>
+  <meta name="description" content="Cabinet Veterinar Praxis Vetlife pe Bulevardul Pache Protopopescu 45, București. Consultații, prevenție și îngrijire empatică pentru câini și pisici. 4,8★ din peste 1.000 de recenzii." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --forest: #1C4A42;
+      --forest-dark: #133630;
+      --sage-soft: #E9F2EE;
+      --terracotta: #D1734B;
+      --terracotta-dark: #B65D37;
+      --ink: #1A2624;
+      --muted: #556662;
+      --border: #E2E7E3;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --serif: 'Fraunces', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top utility strip */
+    .top-strip {
+      background: var(--forest-dark);
+      color: #DCE9E4;
+      font-size: 0.84rem;
+      padding: 9px 0;
+    }
+    .top-strip-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+    }
+    .top-strip a { color: #FFFFFF; font-weight: 600; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: var(--forest);
+      color: #FAF8F4;
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+    .brand-text strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: var(--forest-dark);
+      line-height: 1.1;
+    }
+    .brand-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--forest); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary {
+      background: var(--forest);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(28, 74, 66, 0.18);
+    }
+    .btn-primary:hover { background: var(--forest-dark); transform: translateY(-1px); }
+    .btn-accent {
+      background: var(--terracotta);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(209, 115, 75, 0.24);
+    }
+    .btn-accent:hover { background: var(--terracotta-dark); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent;
+      color: var(--forest);
+      border: 1.5px solid var(--forest);
+    }
+    .btn-outline:hover { background: var(--sage-soft); }
+
+    /* Hero */
+    .hero { padding: 64px 0 80px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage-soft);
+      color: var(--forest);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.3rem, 4.4vw, 3.6rem);
+      line-height: 1.1;
+      color: var(--forest-dark);
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+    h1 em { color: var(--terracotta); font-style: italic; }
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 540px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .trust-item strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      color: var(--forest-dark);
+    }
+    .trust-item span { font-size: 0.84rem; color: var(--muted); }
+    .hero-media {
+      position: relative;
+    }
+    .hero-photo {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 56px rgba(19, 54, 48, 0.14);
+    }
+    .floating-card {
+      position: absolute;
+      bottom: 20px;
+      left: -20px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      box-shadow: 0 16px 36px rgba(19, 54, 48, 0.12);
+      max-width: 280px;
+    }
+    .floating-card .stars { color: #D98A1C; font-size: 0.95rem; letter-spacing: 2px; }
+    .floating-card strong { display: block; font-size: 0.98rem; color: var(--forest-dark); margin: 4px 0 2px; }
+    .floating-card span { font-size: 0.82rem; color: var(--muted); }
+
+    /* Sections */
+    section { padding: 76px 0; }
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 44px;
+    }
+    .eyebrow {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+      color: var(--forest-dark);
+      line-height: 1.18;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+    .section-head p { color: var(--muted); font-size: 1.02rem; }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(19, 54, 48, 0.08); }
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--sage-soft);
+      color: var(--forest);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 18px;
+    }
+    .card h3 {
+      font-family: var(--serif);
+      font-size: 1.24rem;
+      color: var(--forest-dark);
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+
+    /* Care & Review Split */
+    .split-band {
+      background: var(--forest);
+      color: #F4F7F5;
+      border-radius: var(--radius-lg);
+      padding: 52px;
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .split-band img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+    }
+    .split-band h2 { color: #FFFFFF; }
+    .quote-box {
+      background: rgba(255, 255, 255, 0.09);
+      border-left: 3px solid var(--terracotta);
+      padding: 20px 22px;
+      border-radius: 0 14px 14px 0;
+      margin: 22px 0;
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      font-style: italic;
+      color: #FFFFFF;
+    }
+    .quote-meta { font-family: var(--sans); font-style: normal; font-size: 0.85rem; color: #C5DDD5; margin-top: 8px; display: block; }
+
+    /* Hours & Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .info-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+    }
+    .info-list { list-style: none; display: grid; gap: 18px; margin-top: 20px; }
+    .info-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    .info-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-list span { color: var(--muted); }
+    .info-list strong { color: var(--forest-dark); text-align: right; }
+
+    .form-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+    }
+    .field { margin-bottom: 16px; }
+    .field label { display: block; font-size: 0.86rem; font-weight: 600; color: var(--forest-dark); margin-bottom: 6px; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .form-note { font-size: 0.83rem; color: var(--muted); margin-top: 12px; }
+    .demo-msg {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--sage-soft);
+      color: var(--forest-dark);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .concept-badge {
+      background: var(--sage-soft);
+      color: var(--forest-dark);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .split-band, .contact-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .floating-card { position: static; margin-top: 16px; max-width: 100%; }
+      .hero-photo { height: 340px; }
+      .split-band { padding: 32px 24px; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 600px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .trust-row { grid-template-columns: 1fr; gap: 12px; }
+      .hero { padding: 40px 0 56px; }
+      section { padding: 52px 0; }
+      .info-list li { flex-direction: column; gap: 4px; }
+      .info-list strong { text-align: left; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%231C4A42%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27sans-serif%27 font-size=%2718%27 font-weight=%27700%27>P</text></svg>" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>Bulevardul Pache Protopopescu nr. 45, Sector 2, București</span>
+      <span>Program: L–V 09:00–20:00 · S–D 10:00–14:00 · Tel: <a href="tel:+40787894000">0787 894 000</a></span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <div class="brand-mark">PV</div>
+        <div class="brand-text">
+          <strong>Praxis Vetlife</strong>
+          <span>Cabinet Veterinar · București</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#servicii">Servicii</a>
+        <a href="#despre">Despre noi</a>
+        <a href="#program">Program &amp; Contact</a>
+      </nav>
+      <a href="tel:+40787894000" class="btn btn-primary">Sună acum</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">★ 4,8 din 1.062 recenzii · Noi alegem viața</div>
+          <h1>Îngrijire veterinară cu <em>empatie</em> și grijă reală în Sectorul 2</h1>
+          <p class="hero-lead">
+            Cabinetul Veterinar Praxis Vetlife din București, pe Bulevardul Pache Protopopescu 45, oferă consultații, prevenție și tratament dedicat pentru companionul tău, 7 zile din 7.
+          </p>
+          <div class="hero-actions">
+            <a href="#programare" class="btn btn-accent">Solicită o programare</a>
+            <a href="tel:+40216421321" class="btn btn-outline">021 642 1321</a>
+          </div>
+          <div class="trust-row">
+            <div class="trust-item">
+              <strong>4,8 / 5</strong>
+              <span>1.062 opinii online</span>
+            </div>
+            <div class="trust-item">
+              <strong>7 zile</strong>
+              <span>Deschis și în weekend</span>
+            </div>
+            <div class="trust-item">
+              <strong>Sector 2</strong>
+              <span>Bd. Pache Protopopescu 45</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img class="hero-photo" src="../assets/batch2/praxis-hero.jpg" alt="Consultație veterinară blândă într-un cabinet modern" />
+          <div class="floating-card">
+            <div class="stars">★★★★★</div>
+            <strong>Deschis zilnic pentru pacienți</strong>
+            <span>Luni–Vineri 09:00–20:00 · Sâmbătă–Duminică 10:00–14:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicii">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Servicii veterinare</div>
+          <h2>Tot ce are nevoie animalul tău, într-un cabinet de încredere</h2>
+          <p>De la controale de rutină și vaccinări până la monitorizarea sănătății pe termen lung, explicăm clar fiecare pas pentru liniștea ta.</p>
+        </div>
+        <div class="services-grid">
+          <article class="card">
+            <div class="icon-box">🩺</div>
+            <h3>Consultații generale</h3>
+            <p>Evaluare clinică completă pentru câini și pisici, recomandări personalizate de îngrijire și plan de tratament adaptat fiecărui pacient.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">💉</div>
+            <h3>Vaccinări &amp; prevenție</h3>
+            <p>Scheme complete de vaccinare, deparazitări interne și externe și controale periodice pentru a preveni afecțiunile sezoniere.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">🐾</div>
+            <h3>Medicină internă</h3>
+            <p>Diagnostic și urmărire atentă pentru afecțiuni acute sau cronice, cu accent pe confortul și recuperarea animalului tău.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">📋</div>
+            <h3>Monitorizare pe termen lung</h3>
+            <p>Istoric medical urmărit consecvent la fiecare vizită, esențial pentru seniori și animale cu nevoi speciale de îngrijire.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">🌿</div>
+            <h3>Consiliere nutrițională</h3>
+            <p>Recomandări de hrană și diete veterinare adaptate vârstei, rasei și sensibilităților digestive sau dermatologice.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">📅</div>
+            <h3>Program extins în weekend</h3>
+            <p>Suntem disponibili inclusiv sâmbăta și duminica între 10:00 și 14:00, astfel încât să nu amâni grija pentru companionul tău.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="despre">
+      <div class="container">
+        <div class="split-band">
+          <img src="../assets/batch2/praxis-care.jpg" alt="Câine liniștit la cabinetul veterinar" />
+          <div>
+            <div class="eyebrow" style="color:#F3B498;">Praxis Vetlife · Noi alegem viața</div>
+            <h2>Peste o mie de stăpâni ne recomandă pentru profesionalism și empatie</h2>
+            <p style="color:#D6E6E0; margin-top:12px;">
+              Fiecare vizită la veterinar poate fi stresantă pentru un animal de companie. De aceea punem răbdarea, comunicarea clară și grija reală pe primul loc.
+            </p>
+            <blockquote class="quote-box">
+              „Cățelușa mea, Tara Iris, a fost tratată desăvârșit de câțiva medici veterinari ai acestei clinici, de-a lungul timpului. Sunt profesioniști și empatici! Toată stima și întreaga mea prețuire!”
+              <span class="quote-meta">— Irene Dima, recenzie verificată pe MedAtlas</span>
+            </blockquote>
+            <a href="tel:+40787894000" class="btn btn-accent">Sună pentru programare: 0787 894 000</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="program">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Program &amp; Contact</div>
+          <h2>Ne găsești ușor pe Bd. Pache Protopopescu nr. 45</h2>
+          <p>Pentru urgențe sau programări rapide, ne poți suna direct la cabinet sau ne poți trimite un mesaj prin formularul de mai jos.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="info-panel">
+            <h3 style="font-family:var(--serif); font-size:1.35rem; color:var(--forest-dark);">Date de contact &amp; Program</h3>
+            <ul class="info-list">
+              <li><span>Adresă</span><strong>Bd. Pache Protopopescu nr. 45, Sector 2, 030167 București</strong></li>
+              <li><span>Telefon mobil</span><strong><a href="tel:+40787894000">0787 894 000</a></strong></li>
+              <li><span>Telefon fix</span><strong><a href="tel:+40216421321">021 642 1321</a></strong></li>
+              <li><span>Email</span><strong><a href="mailto:praxisvetlife@yahoo.com">praxisvetlife@yahoo.com</a></strong></li>
+              <li><span>Luni – Vineri</span><strong>09:00 – 20:00</strong></li>
+              <li><span>Sâmbătă – Duminică</span><strong>10:00 – 14:00</strong></li>
+            </ul>
+          </div>
+          <div class="form-panel" id="programare">
+            <h3 style="font-family:var(--serif); font-size:1.35rem; color:var(--forest-dark); margin-bottom:16px;">Trimite o cerere de programare</h3>
+            <form id="demoForm">
+              <div class="field">
+                <label for="nume">Numele tău</label>
+                <input id="nume" type="text" placeholder="Ex: Andrei Popescu" required />
+              </div>
+              <div class="field">
+                <label for="telefon">Telefon</label>
+                <input id="telefon" type="tel" placeholder="07xx xxx xxx" required />
+              </div>
+              <div class="field">
+                <label for="motiv">Animal de companie &amp; motivul vizitei</label>
+                <textarea id="motiv" placeholder="Ex: Pisică 3 ani, control periodic / vaccinare anuală"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Trimite cererea</button>
+              <p class="form-note">Acesta este un concept de prezentare. Pentru programări reale, sunați la 0787 894 000 sau 021 642 1321.</p>
+              <div class="demo-msg" id="demoMsg">Mulțumim! În versiunea finală, cererea ajunge direct pe praxisvetlife@yahoo.com sau pe WhatsApp.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2027 Praxis Vetlife — Cabinet Veterinar · Bd. Pache Protopopescu 45, București</div>
+      <div class="concept-badge">Concept by <a href="https://tidyrox.com" target="_blank" rel="noopener">TIDYROX</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('demoForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('demoMsg').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
