@@ -94,8 +94,8 @@
     .brand strong { display: block; font-family: var(--serif); font-size: 1.7rem; line-height: 1; color: var(--espresso); }
     .brand small { display: block; margin-top: 4px; letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.68rem; color: var(--muted); }
     .nav-links { display: flex; align-items: center; gap: 26px; }
-    .nav-links a { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--espresso); }
+    .nav-links a:not(.btn) { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:not(.btn):hover { color: var(--espresso); }
     .nav-panel { display: none; }
     .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: var(--paper); cursor: pointer; }
     .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 1.5px; background: var(--espresso); margin: 0 auto; position: relative; }
@@ -104,11 +104,11 @@
 
     .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; font-weight: 600; font-size: 0.92rem; border: 1px solid transparent; transition: background .18s ease, transform .18s ease; }
     .btn:hover { transform: translateY(-1px); }
-    .btn-dark { background: var(--espresso); color: #fff; }
-    .btn-dark:hover { background: #2C221E; }
-    .btn-gold { background: var(--gold); color: var(--espresso); }
-    .btn-gold:hover { background: var(--gold-deep); color: #fff; }
-    .btn-line { border-color: var(--espresso); color: var(--espresso); background: transparent; }
+    .btn-dark, a.btn-dark, a.btn-dark:hover, a.btn-dark:focus-visible { background: var(--espresso); color: #fff; }
+    .btn-dark:hover, a.btn-dark:hover { background: #2C221E; color: #fff; }
+    .btn-gold, a.btn-gold, a.btn-gold:hover, a.btn-gold:focus-visible { background: var(--gold); color: var(--espresso); }
+    .btn-gold:hover, a.btn-gold:hover { background: #B8956C; color: var(--espresso); }
+    .btn-line, a.btn-line { border-color: var(--espresso); color: var(--espresso); background: transparent; }
 
     .hero { padding: 48px 0 72px; }
     .hero-grid { display: grid; grid-template-columns: 1fr 0.92fr; gap: 56px; align-items: center; }

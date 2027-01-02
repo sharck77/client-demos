@@ -91,8 +91,8 @@
     .brand strong { display: block; font-family: var(--display); font-size: 1.7rem; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1; }
     .brand small { display: block; color: var(--muted); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 4px; }
     .nav-links { display: flex; align-items: center; gap: 24px; }
-    .nav-links a { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
-    .nav-links a:hover { color: #fff; }
+    .nav-links a:not(.btn) { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:not(.btn):hover { color: #fff; }
     .nav-panel { display: none; }
     .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: var(--panel); cursor: pointer; }
     .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 1.5px; background: #fff; margin: 0 auto; position: relative; }
@@ -100,9 +100,9 @@
     .menu-btn span::before { top: -6px; } .menu-btn span::after { top: 6px; }
 
     .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.86rem; border: 1px solid transparent; }
-    .btn-amber { background: var(--amber); color: #1A1204; }
-    .btn-amber:hover { background: var(--amber-deep); color: #fff; }
-    .btn-line { border-color: rgba(255,255,255,.28); color: #fff; }
+    .btn-amber, a.btn-amber, a.btn-amber:hover, a.btn-amber:focus-visible { background: var(--amber); color: #1A1204; }
+    .btn-amber:hover, a.btn-amber:hover { background: var(--amber-deep); color: #1A1204; }
+    .btn-line, a.btn-line { border-color: rgba(255,255,255,.28); color: #fff; }
 
     .hero { position: relative; min-height: 78vh; display: grid; align-items: end; }
     .hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

@@ -141,8 +141,8 @@
       letter-spacing: 0.08em; text-transform: uppercase; margin-top: 3px;
     }
     .nav-links { display: flex; align-items: center; gap: 26px; }
-    .nav-links a { color: var(--muted); font-weight: 500; font-size: 0.95rem; }
-    .nav-links a:hover, .nav-links a:focus-visible { color: var(--forest); }
+    .nav-links a:not(.btn) { color: var(--muted); font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:not(.btn):hover, .nav-links a:not(.btn):focus-visible { color: var(--forest); }
     .nav-panel { display: none; }
     .menu-btn {
       display: none; width: 44px; height: 44px; border: 1px solid var(--line);
@@ -166,12 +166,16 @@
     .btn:focus-visible, a:focus-visible, button:focus-visible {
       outline: 2px solid var(--clay); outline-offset: 3px;
     }
-    .btn-primary { background: var(--forest); color: #fff; box-shadow: 0 10px 24px rgba(28, 74, 66, 0.2); }
-    .btn-primary:hover { background: var(--forest-deep); }
-    .btn-clay { background: var(--clay); color: #fff; }
-    .btn-clay:hover { background: var(--clay-deep); }
-    .btn-ghost { background: transparent; color: var(--forest); border-color: var(--forest); }
-    .btn-ghost:hover { background: var(--sage); }
+    .btn-primary, a.btn-primary, a.btn-primary:hover, a.btn-primary:focus-visible {
+      background: var(--forest); color: #fff; box-shadow: 0 10px 24px rgba(28, 74, 66, 0.2);
+    }
+    .btn-primary:hover, a.btn-primary:hover { background: var(--forest-deep); color: #fff; }
+    .btn-clay, a.btn-clay, a.btn-clay:hover, a.btn-clay:focus-visible { background: var(--clay-deep); color: #fff; }
+    .btn-clay:hover, a.btn-clay:hover { background: #8C3F2A; color: #fff; }
+    .btn-ghost, a.btn-ghost { background: transparent; color: var(--forest); border-color: var(--forest); }
+    .btn-ghost:hover, a.btn-ghost:hover { background: var(--sage); color: var(--forest); }
+    .contact .btn-ghost, .contact a.btn-ghost { color: #fff; border-color: rgba(255,255,255,.35); }
+    .contact .btn-ghost:hover, .contact a.btn-ghost:hover { background: rgba(255,255,255,.1); color: #fff; border-color: rgba(255,255,255,.55); }
 
     .hero { padding: 56px 0 72px; }
     .hero-grid {
@@ -349,7 +353,8 @@
         background: var(--paper); border-bottom: 1px solid var(--line); padding: 12px 20px 20px;
       }
       .nav-panel.open { display: grid; gap: 8px; }
-      .nav-panel a { padding: 10px 4px; color: var(--forest-deep); font-weight: 500; }
+      .nav-panel a:not(.btn) { padding: 10px 4px; color: var(--forest-deep); font-weight: 500; }
+      .nav-panel a.btn { color: #fff; }
       .hero-visual img, .split img { height: 420px; }
       .badge-float { left: 12px; }
     }

@@ -92,8 +92,8 @@
     .brand strong { display: block; font-family: var(--display); font-size: 1.15rem; line-height: 1.1; }
     .brand small { display: block; color: var(--muted); font-size: 0.74rem; margin-top: 3px; }
     .nav-links { display: flex; align-items: center; gap: 22px; }
-    .nav-links a { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--ink); }
+    .nav-links a:not(.btn) { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:not(.btn):hover { color: var(--ink); }
     .nav-panel { display: none; }
     .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: var(--paper); cursor: pointer; }
     .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 1.5px; background: var(--ink); margin: 0 auto; position: relative; }
@@ -101,10 +101,10 @@
     .menu-btn span::before { top: -6px; } .menu-btn span::after { top: 6px; }
 
     .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; font-weight: 700; border: 1px solid transparent; }
-    .btn-ink { background: var(--ink); color: #fff; }
-    .btn-ink:hover { background: #1A1C24; }
-    .btn-line { border-color: var(--ink); }
-    .btn-copper { background: var(--copper); color: #fff; }
+    .btn-ink, a.btn-ink, a.btn-ink:hover, a.btn-ink:focus-visible { background: var(--ink); color: #fff; }
+    .btn-ink:hover, a.btn-ink:hover { background: #1A1C24; color: #fff; }
+    .btn-line, a.btn-line { border-color: var(--ink); color: var(--ink); }
+    .btn-copper, a.btn-copper, a.btn-copper:hover, a.btn-copper:focus-visible { background: var(--copper); color: #fff; }
 
     .hero { padding: 36px 0 64px; }
     .hero-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 40px; align-items: stretch; }
